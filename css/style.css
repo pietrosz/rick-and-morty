@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+a {
+  color: #2e7d32;
+}
+
+header {
+  text-align: center;
+  padding: 30px 20px 0;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+header h1 a {
+  color: #333;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1100px;
+  min-height: 70vh;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+#mensagem {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+#mensagem:empty {
+  display: none;
+}
+
+#mensagem.erro {
+  color: #b71c1c;
+  background-color: #ffebee;
+  border: 1px solid #ef9a9a;
+  border-radius: 6px;
+  padding: 15px;
+}
+
+.personagens {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  color: #333;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+}
+
+.card-texto {
+  padding: 12px 15px 15px;
+}
+
+.card h2 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.bolinha {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.alive {
+  background-color: #43a047;
+}
+
+.dead {
+  background-color: #e53935;
+}
+
+.unknown {
+  background-color: #9e9e9e;
+}
+
+.paginacao {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.paginacao button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.paginacao button:hover {
+  background-color: #1b5e20;
+}
+
+.paginacao button:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.voltar {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.voltar:hover {
+  text-decoration: underline;
+}
+
+.detalhes {
+  display: flex;
+  gap: 30px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+}
+
+.detalhes:empty {
+  display: none;
+}
+
+.detalhes img {
+  width: 300px;
+  height: 300px;
+  border-radius: 8px;
+}
+
+.info h2 {
+  font-size: 30px;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+.info p {
+  margin-bottom: 8px;
+}
+
+/* media pra deixar no celular perfeito */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  .personagens {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .card h2 {
+    font-size: 15px;
+  }
+
+  .detalhes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detalhes img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+}
